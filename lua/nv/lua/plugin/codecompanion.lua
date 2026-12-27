@@ -34,5 +34,10 @@ return {
     },
   },
 
+  keys = {
+    { "<leader>i", mode = "x", "<Cmd>CodeCompanion<CR>",         desc = "Inline chat on selection" },
+    { "<leader>a", mode = "x", "<Cmd>CodeCompanionChat Add<CR>", desc = "Add selection to chat" },
+  },
+
   event = "VeryLazy",
 }
